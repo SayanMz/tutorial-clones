@@ -1,0 +1,21 @@
+# Local configuration and signing keys
+local.properties
+*.jks
+*.keystore
+keystore/
+
+# Gradle & build outputs
+.gradle/
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
