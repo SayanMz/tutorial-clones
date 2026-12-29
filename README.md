@@ -1,0 +1,1 @@
+This is a place for all my previously practices tutorial course projects that I finished so far, will be used for only personal future referrences.
