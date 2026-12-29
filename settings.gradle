@@ -31,3 +31,4 @@ def addSubproject(name, path) {
 // Sub-projects
 addSubproject('court-counter', '1_Court Counter/app')
 addSubproject('learn-miwok', '2_Learn Miwok/app')
+addSubproject('mioamore-shop', '3_MioAmore Shop/app')

@@ -45,3 +45,4 @@ This repository uses a centralized Gradle build configuration at the root level 
 ## Verification
 - `./gradlew :court-counter:assembleDebug` completed with **BUILD SUCCESSFUL** (34 actionable tasks).
 - `./gradlew :learn-miwok:assembleDebug` completed with **BUILD SUCCESSFUL** (34 actionable tasks).
+- `./gradlew :mioamore-shop:assembleDebug` completed with **BUILD SUCCESSFUL** (34 actionable tasks).
