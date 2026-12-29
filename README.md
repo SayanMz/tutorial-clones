@@ -5,7 +5,7 @@ This repository uses a centralized Gradle build configuration at the root level 
 ## Centralized Root Build System (`/`)
 - **`settings.gradle`**: Repository-wide `pluginManagement` and `dependencyResolutionManagement`, plus an `addSubproject(name, path)` helper for registering sub-projects.
 - **`build.gradle`**: Root `subprojects` block automatically applying `compileSdk 34`, `minSdk 24`, `targetSdk 34`, and Java 17 compatibility to all current and future sub-modules.
-- **`gradle/libs.versions.toml`**: Centralized Gradle Version Catalog managing AGP (`8.13.2`), Kotlin (`2.2.21`), and library dependencies (`appcompat`, `material`, `constraintlayout`, `junit`, `espresso`).
+- **`gradle/libs.versions.toml`**: Centralized Gradle Version Catalog managing AGP (`8.13.2`), Kotlin (`2.2.21`), and library dependencies (`appcompat`, `material`, `constraintlayout`, `viewpager`, `legacy-support-v4`, `junit`, `espresso`).
 - **`gradle.properties`**: Shared JVM arguments and AndroidX properties.
 - **Root Gradle Wrapper**: `gradlew`, `gradlew.bat`, and Gradle `8.14.8` configured at the project root.
 
@@ -44,3 +44,4 @@ This repository uses a centralized Gradle build configuration at the root level 
 
 ## Verification
 - `./gradlew :court-counter:assembleDebug` completed with **BUILD SUCCESSFUL** (34 actionable tasks).
+- `./gradlew :learn-miwok:assembleDebug` completed with **BUILD SUCCESSFUL** (34 actionable tasks).
